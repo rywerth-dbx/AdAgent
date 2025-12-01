@@ -14,7 +14,9 @@
 # Get widget values
 catalog = ""
 schema = ""
-
+spark.sql(f"CREATE CATALOG IF NOT EXISTS {catalog}")
+spark.sql(f"CREATE SCHEMA IF NOT EXISTS {catalog}.{schema}")
+spark.sql(f"USE {catalog}.{schema}")
 print(f"Using catalog: {catalog}")
 print(f"Using schema: {schema}")
 
