@@ -84,6 +84,9 @@ print("Evaluation completed - check MLflow UI for results")
 
 # COMMAND ----------
 
+from mlflow.genai.scorers import RelevanceToQuery, Safety, Guidelines
+from email_agent_with_mcp import AGENT
+
 length_guideline = Guidelines(
     guidelines="The subject lines should be no longer than 10 words. The reasoning provided can be longer.",
     violation_score=100,
