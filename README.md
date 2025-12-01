@@ -45,7 +45,26 @@ The demo will install these automatically, but ensure your cluster supports:
 
 ## Step 1: Data Generation and Setup
 
-### 1.1 Configure Your Environment
+### 1.1 Import the Repository to Databricks
+
+Before you begin, you'll need to import this repository into your Databricks workspace:
+
+1. **Download the Repository**
+   - Click the green "Code" button at the top of this GitHub repository
+   - Select "Download ZIP"
+   - Save the ZIP file to your local machine
+
+2. **Import to Databricks Workspace**
+   - Navigate to your Databricks workspace
+   - In the left sidebar, click on "Workspace"
+   - Navigate to the folder where you want to import the demo (e.g., `/Users/your_email@company.com/`)
+   - Click the menu icon (three dots or hamburger menu) and select "Import"
+   - Choose "File" and upload the ZIP file you downloaded
+   - Databricks will extract and import all the notebooks and files
+
+For detailed instructions on importing files, see the [Databricks documentation on importing files](https://docs.databricks.com/aws/en/files/workspace-basics#import-a-file).
+
+### 1.2 Configure Your Environment
 
 Before starting, you'll need to decide on your Unity Catalog namespace:
 - **Catalog**: Choose an existing catalog or create a new one (e.g., `main`, `demo_catalog`)
@@ -53,7 +72,7 @@ Before starting, you'll need to decide on your Unity Catalog namespace:
 
 ⚠️ **Important**: Ideally, the schema you choose should be dedicated to this demo and contain no other functions, as the MCP function toolkit will discover all functions in the schema.
 
-### 1.2 Set Up Tables and Data
+### 1.3 Set Up Tables and Data
 
 Navigate to the `data_generation/setup_tables_and_data.py` notebook.
 

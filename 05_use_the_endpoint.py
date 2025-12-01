@@ -31,7 +31,6 @@ for the company Nike and Customer Segment group 20 that generate the highest ope
 
 input_msgs = [{"role": "user", "content": f"{user_prompt}"}]
 endpoint = "<agent-endpoint-name>" # TODO: update this with your endpoint name
-endpoint = "agents_main-ryan_werth-email_subject_line_agent" 
 
 w = WorkspaceClient()
 client = w.serving_endpoints.get_open_ai_client()
