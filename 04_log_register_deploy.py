@@ -102,8 +102,8 @@ print(validation_result)
 mlflow.set_registry_uri("databricks-uc")
 
 # Define UC model location. 
-catalog = "main" 
-schema = "ryan_werth" 
+catalog = "" #ADD YOUR CATALOG NAME HERE
+schema = "" #ADD YOUR SCHEMA NAME HERE
 model_name = "email_subject_line_agent"
 UC_MODEL_NAME = f"{catalog}.{schema}.{model_name}"
 
